@@ -1,6 +1,4 @@
-[AVR Compiler](https://sourceforge.net/projects/winavr/) for cross compilation.
-SimulIDE for Simulation of Hardware circuits.
-Visual Studio Code for compiling the code, Git integration for Source Code Management 
-cppcheck for Static Analysis.
-Doxygen for generating documents.
-To run cppcheck and doxygen commands from terminal, find and add cppcheck.exe and doxygen.exe locations to PATH variable in Windows
+1. [AVR Compiler](https://sourceforge.net/projects/winavr/) for cross compilation.
+2. [SimulIDE](https://www.simulide.com/p/downloads.html) for Simulation of Hardware circuits.
+3. [Make Installer](https://sourceforge.net/projects/gnuwin32/files/make/3.81/make-3.81.exe/download?use_mirror=excellmedia&download=) from [GNUWin32](http://gnuwin32.sourceforge.net/packages/make.htm) for automating the build without using IDE.
+4. [cppcheck](http://cppcheck.sourceforge.net/) for Static Analysis.
